@@ -1,0 +1,7 @@
+﻿sm1413/financial_goals.py
+    F 4:0 validate_financial_goal - C (13)
+    F 62:0 calculate_monthly_savings - A (1)
+    F 68:0 assess_goal_feasibility - A (1)
+
+3 blocks (classes, functions, methods) analyzed.
+Average complexity: A (5.0)

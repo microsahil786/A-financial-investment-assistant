@@ -1,0 +1,277 @@
+﻿python : test_duration_eleven (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_eleven) ... ok
+At line:1 char:1
++ python -m unittest discover -s sm1413/test -t . -v 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_duration_e..._eleven) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_duration_fifty_nine (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_fifty_nine) ... ok
+test_duration_one (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_one) ... ok
+test_duration_sixty (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_sixty) ... ok
+test_duration_sixty_one (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_sixty_one) ... ok
+test_duration_thirteen (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_thirteen) ... ok
+test_duration_twelve (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_twelve) ... ok
+test_duration_two (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_two) ... ok
+test_duration_zero (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_duration_zero) ... ok
+test_savings_above_target (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_savings_above_target) ... ok
+test_savings_above_zero (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_savings_above_zero) ... ok
+test_savings_below_target (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_savings_below_target) ... ok
+test_savings_below_zero (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_savings_below_zero) ... ok
+test_savings_equal_target (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_savings_equal_target) ... ok
+test_savings_equal_zero (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_savings_equal_zero) ... ok
+test_target_above_zero (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_target_above_zero) ... ok
+test_target_below_zero (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_target_below_zero) ... ok
+test_target_equal_zero (sm1413.test.blackbox.boundary_value.test_us28_boundary.TestUS28BoundaryValues.test_target_equal_zero) ... ok
+test_decimal_financial_amounts (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_decimal_financial_amounts) 
+... ok
+test_fractional_duration (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_fractional_duration) ... ok
+test_invalid_duration (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_invalid_duration) ... ok
+test_invalid_priority (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_invalid_priority) ... ok
+test_long_term_achieved (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_long_term_achieved) ... ok
+test_long_term_partial_savings (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_long_term_partial_savings) 
+... ok
+test_long_term_zero_savings (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_long_term_zero_savings) ... ok
+test_medium_term_excess_savings 
+(sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_medium_term_excess_savings) ... ok
+test_medium_term_partial_savings 
+(sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_medium_term_partial_savings) ... ok
+test_medium_term_zero_savings (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_medium_term_zero_savings) 
+... ok
+test_multiple_invalid_inputs (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_multiple_invalid_inputs) ... 
+ok
+test_negative_savings (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_negative_savings) ... ok
+test_negative_target (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_negative_target) ... ok
+test_non_numeric_target (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_non_numeric_target) ... ok
+test_short_term_achieved (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_short_term_achieved) ... ok
+test_short_term_partial_savings 
+(sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_short_term_partial_savings) ... ok
+test_short_term_zero_savings (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_short_term_zero_savings) ... 
+ok
+test_zero_target (sm1413.test.blackbox.category_partition.test_us28_category.TestUS28CategoryPartition.test_zero_target) ... ok
+test_achieved_goal (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_achieved_goal) ... ok
+test_boolean_duration (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_boolean_duration) ... 
+ok
+test_boolean_savings (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_boolean_savings) ... ok
+test_boolean_target (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_boolean_target) ... ok
+test_decimal_duration (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_decimal_duration) ... 
+ok
+test_empty_priority (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_empty_priority) ... ok
+test_high_priority (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_high_priority) ... ok
+test_in_progress_goal (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_in_progress_goal) ... 
+ok
+test_infinite_savings (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_infinite_savings) ... 
+ok
+test_infinite_target (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_infinite_target) ... ok
+test_invalid_priority (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_invalid_priority) ... 
+ok
+test_long_term_duration (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_long_term_duration) 
+... ok
+test_low_priority (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_low_priority) ... ok
+test_medium_priority (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_medium_priority) ... ok
+test_medium_term_duration 
+(sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_medium_term_duration) ... ok
+test_nan_savings (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_nan_savings) ... ok
+test_nan_target (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_nan_target) ... ok
+test_negative_duration (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_negative_duration) 
+... ok
+test_negative_savings (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_negative_savings) ... 
+ok
+test_negative_target (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_negative_target) ... ok
+test_none_priority (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_none_priority) ... ok
+test_none_savings (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_none_savings) ... ok
+test_none_target (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_none_target) ... ok
+test_positive_savings (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_positive_savings) ... 
+ok
+test_short_term_duration 
+(sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_short_term_duration) ... ok
+test_string_duration (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_string_duration) ... ok
+test_string_savings (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_string_savings) ... ok
+test_string_target (sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_string_target) ... ok
+test_valid_decimal_target 
+(sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_valid_decimal_target) ... ok
+test_valid_integer_target 
+(sm1413.test.blackbox.equivalence_partitioning.test_us28_equivalence.TestUS28EquivalencePartitioning.test_valid_integer_target) ... ok
+test_random_invalid_goals (sm1413.test.blackbox.random_testing.test_us28_random.TestUS28Random.test_random_invalid_goals)
+Generate 500 invalid financial goal combinations. ... ok
+test_random_valid_goals (sm1413.test.blackbox.random_testing.test_us28_random.TestUS28Random.test_random_valid_goals)
+Generate 500 valid financial goal combinations. ... ok
+test_ac01_positive_target_amount 
+(sm1413.test.blackbox.specification_based.test_us28_specification.TestUS28Specification.test_ac01_positive_target_amount)
+AC01: Target amount must be greater than zero. ... ok
+test_ac02_non_negative_savings (sm1413.test.blackbox.specification_based.test_us28_specification.TestUS28Specification.test_ac02_non_negative_savings)
+AC02: Current savings must be non-negative. ... ok
+test_ac03_positive_integer_duration 
+(sm1413.test.blackbox.specification_based.test_us28_specification.TestUS28Specification.test_ac03_positive_integer_duration)
+AC03: Duration must be a positive whole number. ... ok
+test_ac04_valid_priority (sm1413.test.blackbox.specification_based.test_us28_specification.TestUS28Specification.test_ac04_valid_priority)
+AC04: Priority must be low, medium or high. ... ok
+test_ac05_meaningful_error_messages 
+(sm1413.test.blackbox.specification_based.test_us28_specification.TestUS28Specification.test_ac05_meaningful_error_messages)
+AC05: Invalid inputs produce meaningful errors. ... ok
+test_ac06_goal_classification (sm1413.test.blackbox.specification_based.test_us28_specification.TestUS28Specification.test_ac06_goal_classification)
+AC06: Classify goals according to duration. ... ok
+test_ac07_achieved_goal_identification 
+(sm1413.test.blackbox.specification_based.test_us28_specification.TestUS28Specification.test_ac07_achieved_goal_identification)
+AC07: Identify achieved and unfinished goals. ... ok
+test_concolic_path_exploration (sm1413.test.research.concolic_testing.test_us28_concolic.TestUS28Concolic.test_concolic_path_exploration)
+Explore paths starting from one concrete input. ... ok
+test_se01_invalid_target_type 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se01_invalid_target_type) ... ok
+test_se02_non_finite_target 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se02_non_finite_target) ... ok
+test_se03_non_positive_target 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se03_non_positive_target) ... ok
+test_se04_invalid_savings_type 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se04_invalid_savings_type) ... ok
+test_se05_non_finite_savings 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se05_non_finite_savings) ... ok
+test_se06_negative_savings 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se06_negative_savings) ... ok
+test_se07_invalid_duration_type 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se07_invalid_duration_type) ... ok
+test_se08_non_positive_duration 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se08_non_positive_duration) ... ok
+test_se09_invalid_priority 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se09_invalid_priority) ... ok
+test_se10_short_term_in_progress 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se10_short_term_in_progress) ... ok
+test_se11_short_term_achieved 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se11_short_term_achieved) ... ok
+test_se12_medium_term_in_progress 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se12_medium_term_in_progress) ... ok
+test_se13_medium_term_achieved 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se13_medium_term_achieved) ... ok
+test_se14_long_term_in_progress 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se14_long_term_in_progress) ... ok
+test_se15_long_term_achieved 
+(sm1413.test.research.symbolic_execution.test_us28_symbolic_execution.TestUS28SymbolicExecution.test_se15_long_term_achieved) ... ok
+test_path_01_invalid_target_type (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_01_invalid_target_type) 
+... ok
+test_path_02_non_finite_target (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_02_non_finite_target) ... ok
+test_path_03_non_positive_target (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_03_non_positive_target) 
+... ok
+test_path_04_invalid_savings_type (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_04_invalid_savings_type) 
+... ok
+test_path_05_non_finite_savings (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_05_non_finite_savings) ... 
+ok
+test_path_06_negative_savings (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_06_negative_savings) ... ok
+test_path_07_invalid_duration_type 
+(sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_07_invalid_duration_type) ... ok
+test_path_08_non_positive_duration 
+(sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_08_non_positive_duration) ... ok
+test_path_09_invalid_priority (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_09_invalid_priority) ... ok
+test_path_10_short_term_in_progress 
+(sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_10_short_term_in_progress) ... ok
+test_path_11_medium_term_in_progress 
+(sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_11_medium_term_in_progress) ... ok
+test_path_12_long_term_in_progress 
+(sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_12_long_term_in_progress) ... ok
+test_path_13_goal_achieved (sm1413.test.whitebox.basis_path_testing.test_us28_basis_path.TestUS28BasisPath.test_path_13_goal_achieved) ... ok
+test_bc01_target_type_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc01_target_type_branch) ... ok
+test_bc02_target_value_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc02_target_value_branch) ... ok
+test_bc03_savings_type_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc03_savings_type_branch) ... ok
+test_bc04_savings_value_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc04_savings_value_branch) ... ok
+test_bc05_duration_type_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc05_duration_type_branch) ... ok
+test_bc06_duration_value_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc06_duration_value_branch) ... ok
+test_bc07_priority_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc07_priority_branch) ... ok
+test_bc08_short_term_decision (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc08_short_term_decision) ... ok
+test_bc09_medium_term_decision (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc09_medium_term_decision) ... ok
+test_bc10_goal_completion_branch (sm1413.test.whitebox.branch_coverage.test_us28_branch.TestUS28BranchCoverage.test_bc10_goal_completion_branch) ... 
+ok
+test_ct01_target_not_finite (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct01_target_not_finite) ... ok
+test_ct02_target_finite_non_positive 
+(sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct02_target_finite_non_positive) ... ok
+test_ct03_target_finite_positive 
+(sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct03_target_finite_positive) ... ok
+test_ct04_savings_not_finite (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct04_savings_not_finite) ... ok
+test_ct05_savings_finite_negative 
+(sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct05_savings_finite_negative) ... ok
+test_ct06_savings_finite_non_negative 
+(sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct06_savings_finite_non_negative) ... ok
+test_ct07_invalid_target_type (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct07_invalid_target_type) ... 
+ok
+test_ct08_invalid_savings_type (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct08_invalid_savings_type) 
+... ok
+test_ct09_invalid_duration_type (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct09_invalid_duration_type) 
+... ok
+test_ct10_valid_input_types (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct10_valid_input_types) ... ok
+test_ct11_non_positive_duration (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct11_non_positive_duration) 
+... ok
+test_ct12_positive_duration (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct12_positive_duration) ... ok
+test_ct13_invalid_priority (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct13_invalid_priority) ... ok
+test_ct14_valid_priorities (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct14_valid_priorities) ... ok
+test_ct15_short_term_condition (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct15_short_term_condition) 
+... ok
+test_ct16_medium_term_condition (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct16_medium_term_condition) 
+... ok
+test_ct17_long_term_condition (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct17_long_term_condition) ... 
+ok
+test_ct18_goal_achieved (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct18_goal_achieved) ... ok
+test_ct19_goal_in_progress (sm1413.test.whitebox.condition_testing.test_us28_condition.TestUS28ConditionTesting.test_ct19_goal_in_progress) ... ok
+test_sc01_invalid_target_type (sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc01_invalid_target_type) 
+... ok
+test_sc02_invalid_target_value (sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc02_invalid_target_value) 
+... ok
+test_sc03_invalid_savings_type (sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc03_invalid_savings_type) 
+... ok
+test_sc04_invalid_savings_value 
+(sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc04_invalid_savings_value) ... ok
+test_sc05_invalid_duration_type 
+(sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc05_invalid_duration_type) ... ok
+test_sc06_invalid_duration_value 
+(sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc06_invalid_duration_value) ... ok
+test_sc07_invalid_priority (sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc07_invalid_priority) ... ok
+test_sc08_short_term_in_progress 
+(sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc08_short_term_in_progress) ... ok
+test_sc09_medium_term_achieved (sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc09_medium_term_achieved) 
+... ok
+test_sc10_long_term_goal (sm1413.test.whitebox.statement_coverage.test_us28_statement.TestUS28StatementCoverage.test_sc10_long_term_goal) ... ok
+
+----------------------------------------------------------------------
+Ran 143 tests in 0.248s
+
+OK
+
+Input: (10000, 2000, 24, 2)
+Path: ('Not(target <= 0)', 'Not(savings < 0)', 'Not(duration <= 0)', 'Not(duration <= 12)', 'duration <= 60', 'Not(savings >= target)')
+Expected: ('medium-term', 'in-progress')
+
+Input: (0, 0, 0, 0)
+Path: ('target <= 0',)
+Expected: invalid-target
+
+Input: (1, -1, 0, 0)
+Path: ('Not(target <= 0)', 'savings < 0')
+Expected: invalid-savings
+
+Input: (1, 0, 0, 0)
+Path: ('Not(target <= 0)', 'Not(savings < 0)', 'duration <= 0')
+Expected: invalid-duration
+
+Input: (1, 0, 1, 0)
+Path: ('Not(target <= 0)', 'Not(savings < 0)', 'Not(duration <= 0)', 'duration <= 12', 'Not(savings >= target)')
+Expected: ('short-term', 'in-progress')
+
+Input: (1, 0, 61, 0)
+Path: ('Not(target <= 0)', 'Not(savings < 0)', 'Not(duration <= 0)', 'Not(duration <= 12)', 'Not(duration <= 60)', 'Not(savings >= target)')
+Expected: ('long-term', 'in-progress')
+
+Input: (1, 1, 13, 0)
+Path: ('Not(target <= 0)', 'Not(savings < 0)', 'Not(duration <= 0)', 'Not(duration <= 12)', 'duration <= 60', 'savings >= target')
+Expected: ('medium-term', 'achieved')
+
+Input: (1, 1, 1, 0)
+Path: ('Not(target <= 0)', 'Not(savings < 0)', 'Not(duration <= 0)', 'duration <= 12', 'savings >= target')
+Expected: ('short-term', 'achieved')
+
+Input: (1, 1, 61, 0)
+Path: ('Not(target <= 0)', 'Not(savings < 0)', 'Not(duration <= 0)', 'Not(duration <= 12)', 'Not(duration <= 60)', 'savings >= target')
+Expected: ('long-term', 'achieved')
+
+============================================================
+CONCOLIC TESTING SUMMARY
+============================================================
+Explored paths: 9
+Unique outcomes: 9
+All modelled paths explored.
+============================================================
