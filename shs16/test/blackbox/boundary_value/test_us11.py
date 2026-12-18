@@ -7,15 +7,21 @@ from investment_assistant.models import (
     InsufficientFundsError,
     InsufficientHoldingsError,
     Portfolio,
+    Transaction,
     ValidationError,
 )
 from investment_assistant.portfolio_manager import create_portfolio
 
 
 def execute_buy_order(portfolio, ticker, asset_class, quantity, price, allow_fractional=True, sector='GENERAL', wrapper='TAXABLE'):
-    cost = round(quantity * price, 2)
+    if not allow_fractional and quantity != int(quantity):
+        raise ValidationError('Fractional shares disallowed.')
+    val = quantity * price
+    fee = round((max(2.0, val * 0.0025) + val * 0.005) if portfolio.fee_tier == 'STANDARD' else 0.0, 2)
+    cost = round(val + fee, 2)
     portfolio.cash_balance = round(portfolio.cash_balance - cost, 2)
-    portfolio.holdings[ticker] = Holding(ticker=ticker, asset_class=asset_class, quantity=float(quantity), average_cost=float(price), sector=sector, currency=portfolio.currency, wrapper=wrapper)
+    portfolio.holdings[ticker] = Holding(ticker=ticker, asset_class=asset_class, quantity=float(quantity), average_cost=round(cost / quantity, 4), sector=sector, currency=portfolio.currency, wrapper=wrapper)
+    return Transaction(tx_id='TX-0001', tx_type='BUY', ticker=ticker, quantity=float(quantity), price=float(price), fee=fee)
 
 
 class TestMember2BoundaryValue(unittest.TestCase):
