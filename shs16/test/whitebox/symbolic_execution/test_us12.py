@@ -7,6 +7,7 @@ from investment_assistant.models import (
     InsufficientFundsError,
     InsufficientHoldingsError,
     Portfolio,
+    Transaction,
     ValidationError,
 )
 from investment_assistant.portfolio_manager import execute_buy_order
