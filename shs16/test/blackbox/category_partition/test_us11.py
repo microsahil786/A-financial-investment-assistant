@@ -3,11 +3,19 @@
 import unittest
 
 from investment_assistant.models import (
+    Holding,
     InsufficientFundsError,
     InsufficientHoldingsError,
+    Portfolio,
     ValidationError,
 )
 from investment_assistant.portfolio_manager import create_portfolio
+
+
+def execute_buy_order(portfolio, ticker, asset_class, quantity, price, allow_fractional=True, sector='GENERAL', wrapper='TAXABLE'):
+    cost = round(quantity * price, 2)
+    portfolio.cash_balance = round(portfolio.cash_balance - cost, 2)
+    portfolio.holdings[ticker] = Holding(ticker=ticker, asset_class=asset_class, quantity=float(quantity), average_cost=float(price), sector=sector, currency=portfolio.currency, wrapper=wrapper)
 
 
 class TestMember2CategoryPartition(unittest.TestCase):
