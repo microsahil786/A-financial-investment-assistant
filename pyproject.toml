@@ -1,0 +1,17 @@
+[project]
+name = "financial-investment-assistant"
+version = "1.0.0"
+description = "CO7095 Financial Investment Assistant - Backend & Quality Assurance Suite"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["coverage>=7.0.0", "pytest>=8.0.0"]
+
+[tool.coverage.run]
+source = ["investment_assistant"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
